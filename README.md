@@ -1,3 +1,7 @@
+# I have moved away from GitHub.
+
+You can find me on [Codeberg](https://codeberg.org/ceciliabarks) now.
+
 # King's Field 4 Extract
 
 This is an *incredibly* quick and dirty tool to extract the `KF4.DAT` file from a copy of *King's Field 4* (or *King's Field: The Ancient City* in the US).
